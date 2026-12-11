@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CineScope – Discover your next movie</title>
+<meta name="description" content="CineScope is a movie discovery site with featured and trending picks, genre browsing, search, sorting, movie details and a personal watchlist. All titles and ratings are fictional demo data.">
+<meta name="theme-color" content="#0c0c10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e8b04b'/%3E%3Cpath d='M12 8v16l12-8z' fill='%230c0c10'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">CineScope</a>
+  <nav aria-label="Main">
+    <a data-r="home" href="#/">Home</a>
+    <a data-r="explore" href="#/explore">Explore</a>
+    <a data-r="watchlist" href="#/watchlist">Watchlist <b id="wc">0</b></a>
+  </nav>
+</header>
+<main id="app"><p class="loading">Loading the catalogue…</p></main>
+<footer><p>CineScope is a portfolio demo. All titles, cast names, synopses and ratings are fictional demo data.</p></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
